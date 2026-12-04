@@ -35,7 +35,7 @@ orgs.newOrg('tools.gef', 'eclipse-gef') {
       ],
     },
     orgs.newRepo('gef-classic') {
-      default_branch: "master",
+      default_branch: "main",
       delete_branch_on_merge: false,
       description: "Eclipse GEF(tm) Classic code",
       has_discussions: true,
